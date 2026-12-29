@@ -1,4 +1,4 @@
-# # Height Prediction using Decision Tree Regressor
+# Height Prediction using Decision Tree Regressor
 
 This project implements a Machine Learning model using a **Decision Tree Regressor** to predict human height based on age. It includes data loading, preprocessing, split testing, model training, performance evaluation, and visualization.
 
